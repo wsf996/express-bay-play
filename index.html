@@ -53,7 +53,9 @@ nav{right:max(var(--m),env(safe-area-inset-right));gap:calc(var(--nav)*.25)}
 #loading img{width:clamp(56px,20vmin,104px);height:auto;filter:drop-shadow(0 5px 0 #12679b30)}
 #loading span{width:30px;height:30px;border:4px solid white;border-top-color:#f68713;border-radius:50%;animation:spin .8s linear infinite}
 @media(prefers-reduced-motion:reduce){#loading span{animation:none}}
-#feedbackLink{color:#006080;font-weight:800;text-underline-offset:3px}
+#feedbackLink{display:flex;width:max-content;max-width:100%;min-height:42px;align-items:center;margin:.55em 0 .25em;border:2px solid #173a5b;border-radius:24px;padding:0 1em;box-shadow:0 2px #173a5b;color:#123f62;background:#d4f4ff;font-weight:800;text-decoration:none;white-space:nowrap;touch-action:manipulation}
+#feedbackLink:hover{background:#a6e9fc}
+#feedbackLink:active{transform:translateY(2px);box-shadow:none}
 #feedbackLink:focus-visible{outline:2px solid #006080;outline-offset:1px}
 @keyframes spin{to{transform:rotate(360deg)}}
 .stats{left:max(var(--m),env(safe-area-inset-left));border-radius:calc(var(--nav)*.45);height:var(--nav);font-size:calc(var(--nav)*.45);overflow:hidden}
@@ -1320,7 +1322,7 @@ body[data-view=help] .guide-topics:focus-visible{outline:2px solid #167692;outli
       <div><svg><use href="#bolt"/></svg><p><strong>漂移蓄能，直道冲刺</strong>Shift 加转向漂移，空格用氮气，S 刹车。触屏可组合按键。Esc 或 P 暂停。重撞会掉货。按 C 或从暂停菜单查看车队合影。</p></div>
       <div><svg><use href="#target"/></svg><p><strong>抢急件或稳交货</strong>金箱倒计时内交付，每件加 100 分。热食要趁热，易碎件怕撞，宠物怕长刹，贵重品同批要送满 6 件。达成条件可多赚金币。</p></div>
       <div><svg><use href="#trophy"/></svg><p><strong>攒连送，捡道具</strong>连续 3 批不重撞，进入 7 秒狂热，氮气不耗能。圆形标记是道具，留心过街信号和慢车。</p></div>
-      <div><svg><use href="#question"/></svg><p><strong>换设备或反馈问题</strong>网页与离线进度分开。先从「存档管理」导出，再到新设备导入。<a id="feedbackLink" href="https://github.com/wsf996/express-bay-play/issues/new/choose" target="_blank" rel="noopener noreferrer">在 GitHub 公开反馈 ↗</a>，请勿附存档或个人资料。</p></div>
+      <div><svg><use href="#question"/></svg><p><strong>换设备或反馈问题</strong>网页与离线进度分开。请先在「存档管理」导出，再到新设备导入。公开反馈请勿附存档或个人资料。<a id="feedbackLink" href="https://github.com/wsf996/express-bay-play/issues/new/choose" target="_blank" rel="noopener noreferrer">在 GitHub 反馈 ↗</a></p></div>
     </section>
     <button id="assist" class="switch">辅助漂移 · 开</button>
    </div>
