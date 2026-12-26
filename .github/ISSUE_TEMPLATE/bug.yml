@@ -1,0 +1,63 @@
+name: 游戏问题 · Bug report
+description: 报告打不开、操作异常、画面卡顿或存档问题。Tell us what went wrong.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这里的内容会公开。请勿粘贴账号、密码、令牌、存档、个人路径或完整日志。** 如需配图，请先裁去个人信息。
+        **Reports are public.** Leave out account details, credentials, saves, personal file paths and full logs. Crop sensitive details from screenshots.
+  - type: dropdown
+    id: area
+    attributes:
+      label: 哪儿出了问题？ · Affected area
+      options:
+        - 打不开或黑屏 · Launch or black screen
+        - 操作与转向 · Controls
+        - 卡顿与画面 · Performance or visuals
+        - 订单、计分或奖励 · Deliveries, scoring or rewards
+        - 存档或车影 · Saves or ghost
+        - 其他 · Other
+    validations:
+      required: true
+  - type: dropdown
+    id: edition
+    attributes:
+      label: 你从哪里打开游戏？ · How did you launch the game?
+      options:
+        - 网页试玩 · Web
+        - 解压后的本地网页 · Offline HTML
+        - 不确定 · Unsure
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: 设备和浏览器 · Device and browser
+      description: 写系统和浏览器即可，不确定的版本可省略。OS and browser are enough.
+      placeholder: "Android 15 · Chrome · 横屏 / landscape"
+  - type: textarea
+    id: steps
+    attributes:
+      label: 出问题前做了什么？ · Steps to reproduce
+      description: 从哪个模式开始，在哪个路口按了什么键？若无法启动，请写看到的提示。Include the game mode, location and controls, or the startup message.
+      placeholder: "每日挑战 → 过桥向右 → 进乐园绿门后暂停 → 继续"
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: 实际发生了什么？ · What happened?
+      description: 是偶尔发生还是每次都出现？How often does it happen?
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: 你原本期待什么？ · Expected result
+  - type: input
+    id: challenge
+    attributes:
+      label: 挑战码 · In-game challenge code
+      description: 可留空。只填成绩单上的 EB 挑战码。Optional. Only the EB code on the results screen.
+      placeholder: "EB3-20261226-11ZDGEL-A"

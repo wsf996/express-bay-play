@@ -1,0 +1,24 @@
+<svg width="128" height="128" viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg">
+  <title>小橙 · 晴海湾</title>
+  <defs>
+    <linearGradient id="shell" x2=".15" y2="1">
+      <stop stop-color="#ffec67"/><stop offset=".46" stop-color="#ffab05"/><stop offset="1" stop-color="#ff6419"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".17" y2="1">
+      <stop stop-color="#29537b"/><stop offset=".6" stop-color="#0a1b39"/><stop offset="1" stop-color="#173855"/>
+    </linearGradient>
+    <linearGradient id="led" x2="0" y2="1">
+      <stop stop-color="#f5ffff"/><stop offset=".48" stop-color="#71fff5"/><stop offset="1" stop-color="#22d6ff"/>
+    </linearGradient>
+  </defs>
+  <rect width="124" height="112" x="2" y="8" rx="39" fill="#102b4e"/>
+  <rect width="114" height="99" x="7" y="14" rx="33" fill="url(#shell)"/>
+  <path d="M46 14h14l-6 20H40zm18 0h6l-6 20h-6z" fill="#fff7dd"/>
+  <path d="M15 68Q12 29 44 29H84Q116 29 113 68Q112 100 84 100H44Q16 100 15 68Z" fill="#ffe482"/>
+  <path d="M15 66Q12 27 44 27H84Q116 27 113 66Q112 96 84 96H44Q16 96 15 66Z" fill="url(#glass)"/>
+  <path d="M18 56Q19 30 45 30H83Q96 31 102 38Q67 59 18 56" fill="#aee6ff" opacity=".15"/>
+  <rect x="32" y="43" width="19" height="30" rx="9.5" fill="url(#led)"/>
+  <rect x="77" y="43" width="19" height="30" rx="9.5" fill="url(#led)"/>
+  <path d="M54 74q10 13 20 0" fill="none" stroke="#8efffa" stroke-linecap="round" stroke-width="5"/>
+  <path d="M29 78h7m56 0h7" stroke="#ff8667" stroke-linecap="round" stroke-width="5"/>
+</svg>

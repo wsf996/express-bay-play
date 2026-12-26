@@ -1,0 +1,44 @@
+别催！在送了 · 晴海湾
+Express Bay
+
+把 ZIP 解压到新文件夹，用支持 WebGL 2 的浏览器打开 index.html。
+推荐使用 Chrome 或 Edge。无需登录或安装。手机若只能预览文件，请用下方试玩网址。
+
+第一趟
+点「开始派送」，小橙会自己向前开。A / D 或左右方向键转向，空格冲刺，
+Shift 配合方向键漂移，S 刹车，P 暂停。触屏可以按左右半屏转向。
+车头开进绿色区域才算交货。每局 60 秒，最后 15 秒交货得双倍分。
+
+试试从桥头接生日礼物
+在「每日挑战」输入 EB3-20261226-11ZDGEL-A。
+还剩 53 秒时按住空格约 1.6 秒，落地短按右，提示亮绿就松手。
+拿到金箱后保持右侧车道，穿过乐园绿门。跑完一局可以点「同路再战」。
+
+带走进度
+进度保存在浏览器中。换设备、换目录或在线与离线版本之间切换时，请先备份。
+1. 在原位置打开游戏，从首页「？ → 存档管理 → 导出存档」保存 JSON。
+2. 打开目标版本。若这里已有进度，请先另外导出一份备份。
+3. 点「导入存档」选原来的 JSON，核对预览，再点「确认替换」。
+两份存档不会合并。车影轨迹仅留在原位置，换档或恢复时会清理原轨迹。
+浏览器限制存储时仍可游玩。请在关闭前尝试导出，导入需要允许写入。
+
+Play offline
+Extract the ZIP first. Open index.html in a WebGL 2 browser and press 开始派送.
+Steer with A/D or touch either side of the screen. Space boosts, S brakes and P pauses.
+Drive through green gates to deliver. The last 15 seconds of each 60-second run pay double.
+
+Transfer progress
+Web and offline saves are separate. Use ? → 存档管理 → 导出存档 to export JSON.
+Back up your destination first. Choose 导入存档, check the preview, then 确认替换.
+Import replaces the current save. Ghost tracks do not transfer.
+
+在线试玩 · Play online
+https://wsf996.github.io/express-bay-play/
+
+操作说明 · Controls
+https://github.com/wsf996/express-bay-play#readme
+
+公开反馈 · Public feedback
+https://github.com/wsf996/express-bay-play/issues/new/choose
+反馈会公开，请勿附上存档、密码、令牌或个人信息。
+Never post save files, passwords, tokens or personal information.

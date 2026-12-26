@@ -1,0 +1,46 @@
+name: 玩法建议 · Gameplay suggestion
+description: 哪一段最有趣，哪一段想改？Share a moment you enjoyed or would change.
+title: "[Play] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **这里的内容会公开。** 请勿提供个人信息、账号、密码、令牌或存档。遇到闪退、黑屏等故障请用[游戏问题表单](https://github.com/wsf996/express-bay-play/issues/new?template=bug.yml)。
+        **Suggestions are public.** Keep personal details, credentials and saves private. For crashes or black screens, use the bug form above.
+  - type: dropdown
+    id: topic
+    attributes:
+      label: 想聊哪一段？ · Topic
+      options:
+        - 第一次上手 · First run
+        - 桥头选路与转向 · Bridge and steering
+        - 订单与城市故事 · Deliveries and stories
+        - 同路再战与车影 · Rematches and ghost
+        - 车队与路线册 · Convoy and route book
+        - 画面、音效与操作舒适度 · Visuals, sound and comfort
+        - 其他 · Other
+    validations:
+      required: true
+  - type: textarea
+    id: moment
+    attributes:
+      label: 发生了什么？ · Tell us about a moment
+      description: 你在做什么，哪一点让你想再玩一局或想停下来？What were you doing? What made you want to play again or stop?
+      placeholder: "第一次飞过大桥，我想往右拿金箱，松手时已经到了护栏边……"
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: 想保留或改变什么？ · What would you keep or change?
+      description: 暂时没有具体改法也可以。An observation alone is welcome.
+  - type: dropdown
+    id: control
+    attributes:
+      label: 使用哪种操作？ · Controls
+      options:
+        - 键盘 · Keyboard
+        - 触屏竖屏 · Touch in portrait
+        - 触屏横屏 · Touch in landscape
+        - 鼠标 · Mouse
+        - 其他 · Other

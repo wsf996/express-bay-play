@@ -1,0 +1,51 @@
+name: Publish offline game
+
+"on":
+  push:
+    tags:
+      - "v*"
+
+permissions: {}
+
+concurrency:
+  group: offline-release-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the tagged game
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Verify version, build ZIP and check its digest
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 tools/package.py "$GITHUB_REF_NAME"
+          file="express-bay-play-${GITHUB_REF_NAME}.zip"
+          grep -Fq -- "/releases/download/$GITHUB_REF_NAME/$file" release-notes.md
+          (cd dist && sha256sum --check "$file.sha256")
+
+      - name: Publish the tag and verify both uploaded files
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          file="express-bay-play-${GITHUB_REF_NAME}.zip"
+          gh release create "$GITHUB_REF_NAME" --verify-tag \
+            --title "别催！在送了 · Express Bay $GITHUB_REF_NAME" \
+            --notes-file release-notes.md \
+            "dist/$file" "dist/$file.sha256"
+          checks="$(mktemp -d)"
+          gh release download "$GITHUB_REF_NAME" --dir "$checks" \
+            --pattern "$file" --pattern "$file.sha256"
+          cmp "dist/$file.sha256" "$checks/$file.sha256"
+          (cd "$checks" && sha256sum --check "$file.sha256")
