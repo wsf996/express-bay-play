@@ -1,21 +1,27 @@
-**[▶ 开始试玩](https://wsf996.github.io/express-bay-play/)** · [下载离线版](https://github.com/wsf996/express-bay-play/releases/download/v1.6.1/express-bay-play-v1.6.1.zip) · [查看操作说明](https://github.com/wsf996/express-bay-play#readme)
+**[直接开一局](https://wsf996.github.io/express-bay-play/)** · [操作与存档指南](https://github.com/wsf996/express-bay-play#readme) · [反馈问题](https://github.com/wsf996/express-bay-play/issues/new?template=bug.yml)
 
-欢迎来到晴海湾！在《别催！在送了》首次公开试玩里，你有 60 秒，能送完多长的车队？
+桥头有两条路。左转送掉八件快递，右转抢金箱冲向摩天轮。倒计时就能按住 A 或 D 选方向，最后 15 秒送达得双倍分。
 
-- 点「开始派送」。小橙自动向前开，按 A / D 或触摸左右半屏转向，进绿门交货。最后 15 秒得双倍分。
-- 想试生日专送？进入「每日挑战」，输入 `EB3-20261226-11ZDGEL-A`。过桥向右抢金箱，赶到乐园。完赛后点「同路再战」，追赶自己的最佳车影。
-- 离线玩请下载 **express-bay-play-v1.6.1.zip**，解压后用支持 WebGL 2 的浏览器打开 `index.html`。网页与离线存档各自保留。切换前从「？ → 存档管理」导出 JSON，导入时先备份目标进度。车影轨迹不迁移。
+## 选择版本
 
-欢迎告诉我们第一局在哪儿犹豫了，或哪条路最想再跑一次。手机实机持续游玩表现仍待验证。反馈会公开，请勿附上存档、账号或个人资料。
+| 下载 | 怎么开始 | SHA-256 |
+| --- | --- | --- |
+| [Windows x64 安装版](https://github.com/wsf996/express-bay-play/releases/download/v2.1.0-rc.1/express-bay-win-x64-setup-v2.1.0-rc.1.exe) | 打开 EXE，按提示安装，从开始菜单启动 | [校验值](https://github.com/wsf996/express-bay-play/releases/download/v2.1.0-rc.1/express-bay-win-x64-setup-v2.1.0-rc.1.exe.sha256) |
+| [Windows x64 便携版](https://github.com/wsf996/express-bay-play/releases/download/v2.1.0-rc.1/express-bay-win-x64-portable-v2.1.0-rc.1.zip) | 完整解压至新文件夹，双击 `ExpressBay.exe` | [校验值](https://github.com/wsf996/express-bay-play/releases/download/v2.1.0-rc.1/express-bay-win-x64-portable-v2.1.0-rc.1.zip.sha256) |
+| [离线网页包](https://github.com/wsf996/express-bay-play/releases/download/v2.1.0-rc.1/express-bay-play-v2.1.0-rc.1.zip) | 解压后用支持 WebGL 2 的 Chrome 或 Edge 打开 `index.html` | [校验值](https://github.com/wsf996/express-bay-play/releases/download/v2.1.0-rc.1/express-bay-play-v2.1.0-rc.1.zip.sha256) |
 
-[报告问题](https://github.com/wsf996/express-bay-play/issues/new?template=bug.yml) · [提玩法建议](https://github.com/wsf996/express-bay-play/issues/new?template=gameplay.yml)
+> **公开测试版，程序内显示 2.1.0。** Windows 两包未签名，完整安装与便携版验收尚未结束。便携版复测曾在结算前暂停并关闭。请先备份存档，在 PowerShell 中用 `Get-FileHash -Algorithm SHA256 -LiteralPath '下载文件的完整路径'` 对照校验值。保留系统防护，摘要不符或系统阻止时请勿运行。
 
----
+## 和朋友一起玩
 
-### Express Bay · First public playtest
+- 网页试玩与离线网页包提供单机内容。打开「车库 → 技能模组」选择配装，进入技能派送后按 Q 发动技能。
+- 在 Windows 的「多人派送」选「本机试玩」或「创建局域网房间」。在可信网络中，让朋友用浏览器打开房主电脑显示的地址，再输入房间码。可玩竞速、合作和同服匹配。房主退出会关服。
+- 公开网页不提供公网匹配服务。本次没有 Android 安装包。
 
-[Play now](https://wsf996.github.io/express-bay-play/) · [Controls and save transfer](https://github.com/wsf996/express-bay-play#english) · [Public feedback](https://github.com/wsf996/express-bay-play/issues/new/choose)
+## 保留进度
 
-Press **开始派送** to start. You have 60 seconds. Steer with A/D or tap either side of the screen. Deliver through green gates for double points in the last 15 seconds.
+安装版与便携版共用当前 Windows 用户的游戏档案。网页与桌面进度分开保存。换版本前请在「？ → 存档管理」导出 JSON，保留旧版备份。新存档不能导回旧版，车影不随 JSON 迁移。切换窗口后单机会暂停，回到游戏点「继续派送」再按方向键。
 
-For offline play, extract **express-bay-play-v1.6.1.zip** and open `index.html` in a WebGL 2 browser. Online and offline saves are separate. Back up progress before importing. Extended play on physical phones still needs testing. Please keep personal details and saves out of public reports.
+[上一个公开版 v1.6.1](https://github.com/wsf996/express-bay-play/releases/tag/v1.6.1) · [第三方许可](https://github.com/wsf996/express-bay-play/blob/v2.1.0-rc.1/THIRD_PARTY_NOTICES.md)
+
+**English** · Public preview with Chinese menus. The browser edition is single-player. Use the Windows client to host local multiplayer. The unsigned Windows builds are still under evaluation. Back up your save before upgrading and keep system protections enabled.

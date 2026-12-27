@@ -1,44 +1,23 @@
-别催！在送了 · 晴海湾
-Express Bay
+别催！在送了 · 晴海湾 3D
+v2.1.0-rc.1 晴海湾派送站 · 离线单机包（游戏内显示 2.1.0）
 
-把 ZIP 解压到新文件夹，用支持 WebGL 2 的浏览器打开 index.html。
-推荐使用 Chrome 或 Edge。无需登录或安装。手机若只能预览文件，请用下方试玩网址。
+本包提供单机游戏。若想和朋友一起玩，请由一人使用 Windows 客户端，在「多人派送」创建局域网房间。同一可信网络内的好友用浏览器打开房主显示的网址，再输入房间码。
+
+把 ZIP 解压到新文件夹，再双击 index.html。推荐使用启用硬件加速的 Chrome 或 Edge，需支持 WebGL 2。游戏无需登录或联网。
+如果要带走已有进度，先在原位置打开旧版，从「？ → 存档管理 → 导出存档」保存 JSON。新版中选择导入，核对预览后确认替换。原位置与新位置可能分开保存，车影不随 JSON 迁移。
 
 第一趟
-点「开始派送」，小橙会自己向前开。A / D 或左右方向键转向，空格冲刺，
-Shift 配合方向键漂移，S 刹车，P 暂停。触屏可以按左右半屏转向。
-车头开进绿色区域才算交货。每局 60 秒，最后 15 秒交货得双倍分。
+点「开始派送」。小橙会自动前进。收包裹，穿过绿色门交货。每局 60 秒，最后 15 秒双倍。
+倒计时就能按住 A 或 D，发车按住的方向生效。也可用左右方向键或触屏左右半屏。松手后仍有少许惯性。
+Shift 配合方向漂移，空格冲刺，S 或 ↓ 刹车，P 或 Esc 暂停。切换窗口后回到游戏，点击「继续派送」再按一次方向键。
 
-试试从桥头接生日礼物
-在「每日挑战」输入 EB3-20261226-11ZDGEL-A。
-还剩 53 秒时按住空格约 1.6 秒，落地短按右，提示亮绿就松手。
-拿到金箱后保持右侧车道，穿过乐园绿门。跑完一局可以点「同路再战」。
+试试技能派送
+点「车库 → 技能模组 → 开始技能派送」，使用默认的抢单续航。还剩约 53 秒时按空格冲上桥，过坡松开。还剩约 51 秒时轻点 D 抢右侧金箱。按 Q 或点技能键可延长车上限时件的时限。主动最多用 3 次，冷却 15 秒。被动自动触发。
+点卡片查看条件、换装或卸下。完赛可同路换装、同路再跑或换条路线。点「挑战章」查看最近十局。完成首局后点章即可选择推荐路线和配装。仅技能派送生效，不会改动原榜单和车影。旧版本无法导回第 7 版新存档，请保留原备份。
 
-带走进度
-进度保存在浏览器中。换设备、换目录或在线与离线版本之间切换时，请先备份。
-1. 在原位置打开游戏，从首页「？ → 存档管理 → 导出存档」保存 JSON。
-2. 打开目标版本。若这里已有进度，请先另外导出一份备份。
-3. 点「导入存档」选原来的 JSON，核对预览，再点「确认替换」。
-两份存档不会合并。车影轨迹仅留在原位置，换档或恢复时会清理原轨迹。
-浏览器限制存储时仍可游玩。请在关闭前尝试导出，导入需要允许写入。
+试试同路两种选择
+打开「每日挑战」，输入 EB3-20261226-11ZDGEL-A。
+还剩 53 秒时按住空格约 1.6 秒，落地时短按方向约 0.3 秒，亮绿松手。
+左路能先交 8 件。右路抢金箱，穿过乐园绿门完成生日专送。完赛后选「同路再战」。
 
-Play offline
-Extract the ZIP first. Open index.html in a WebGL 2 browser and press 开始派送.
-Steer with A/D or touch either side of the screen. Space boosts, S brakes and P pauses.
-Drive through green gates to deliver. The last 15 seconds of each 60-second run pay double.
-
-Transfer progress
-Web and offline saves are separate. Use ? → 存档管理 → 导出存档 to export JSON.
-Back up your destination first. Choose 导入存档, check the preview, then 确认替换.
-Import replaces the current save. Ghost tracks do not transfer.
-
-在线试玩 · Play online
-https://wsf996.github.io/express-bay-play/
-
-操作说明 · Controls
-https://github.com/wsf996/express-bay-play#readme
-
-公开反馈 · Public feedback
-https://github.com/wsf996/express-bay-play/issues/new/choose
-反馈会公开，请勿附上存档、密码、令牌或个人信息。
-Never post save files, passwords, tokens or personal information.
+公开测试版下载与更新说明见 https://github.com/wsf996/express-bay-play/releases/tag/v2.1.0-rc.1 。请不要在公开反馈中附上存档或个人信息。

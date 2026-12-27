@@ -4,6 +4,8 @@ name: Publish offline game
   push:
     tags:
       - "v*"
+      # This preview uses a draft with original Windows binaries and explicit checksums.
+      - "!v2.1.0-rc.1"
 
 permissions: {}
 
